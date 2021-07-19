@@ -11,6 +11,8 @@ Search
 
 ## BONUS
 
+User added quotes
+
 Reviews
 
 Comments on quotes

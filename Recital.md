@@ -1,6 +1,6 @@
 Welcome to the recital wiki!
 
-MVPS
+## MVPS
 
 Movie page
 

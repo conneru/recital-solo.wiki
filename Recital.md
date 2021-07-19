@@ -9,8 +9,10 @@ Quote player
 Search
 
 
-BONUS
+## BONUS
 
 Reviews
+
 Comments on quotes
+
 Upvotes/Downvotes

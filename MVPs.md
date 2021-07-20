@@ -2,7 +2,7 @@ Movie page - Page that shows movie info and displays the quotes/quote player for
 
 Quote player- mp3/audio player that will play quotes
 
-Search - ability to search for movies and by genre
+Search - ability to search for movies by name and genre
 
 
 ## BONUS
